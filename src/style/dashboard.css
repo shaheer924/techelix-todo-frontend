@@ -1,0 +1,32 @@
+.task-progress {
+    height: 12px;
+    background-color: var(--surface-color);
+    border-radius: 10px;
+}
+
+.task-progress .progress-bar {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+
+.category-progress {
+    height: 8px;
+    background-color: var(--surface-color);
+    border-radius: 10px;
+}
+
+.category-progress .progress-bar {
+    background-color: var(--progress-color);
+    border-radius: 10px;
+}
+
+.category-progress {
+    height: 10px;
+    background-color: var(--surface-color);
+    border-radius: 20px;
+}
+
+.category-progress .progress-bar {
+    background-color: var(--progress-color);
+    border-radius: 20px;
+}

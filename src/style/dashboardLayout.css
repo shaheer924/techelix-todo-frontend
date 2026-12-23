@@ -1,0 +1,41 @@
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    background-color: #fafafa;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    background-color: #f8f8f8;
+}
+
+.sidebar {
+    --bs-offcanvas-width: 240px;
+    background-color: var(--surface-color) !important;
+}
+
+@media (min-width: 992px) {
+    .sidebar {
+        width: 240px;
+        flex-shrink: 0;
+        border-right: 1px solid #e5e5e5;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .dashboard-main {
+        width: 100%;
+    }
+}

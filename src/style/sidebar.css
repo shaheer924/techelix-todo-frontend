@@ -1,0 +1,29 @@
+.sidebar {
+    --bs-offcanvas-width: 240px;
+    background-color: var(--surface-color) !important;
+    border-right: 1px solid #e5e2dc;
+}
+
+.sidebar .nav-link {
+    color: var(--grey-color);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #e2ded6;
+    color: var(--primary-color);
+}
+
+.sidebar .nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .sidebar {
+        width: 240px;
+        flex-shrink: 0;
+    }
+}

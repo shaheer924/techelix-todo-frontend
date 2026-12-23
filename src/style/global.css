@@ -1,0 +1,161 @@
+:root {
+  --primary-color: #d58b2b;
+  --secondary-color: #75b5c5;
+  --surface-color: #eeebe5;
+  --grey-color: #737373;
+  --text-color: #252525;
+  --background-color: #ffffff;
+  --danger-color: #d3a0a0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #bd7722;
+    --bs-btn-hover-border-color: #bd7722;
+
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #bd7722;
+    --bs-btn-active-border-color: #bd7722;
+
+    --bs-btn-disabled-color: #ffffff;
+    --bs-btn-disabled-bg: var(--primary-color);
+    --bs-btn-disabled-border-color: var(--primary-color);
+    --bs-btn-disabled-opacity: 0.65;
+
+    --bs-btn-focus-shadow-rgb: 213, 139, 43;
+}
+
+.btn {
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.pagination .page-link {
+    color: var(--grey-color);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.pagination .page-link:hover {
+    background-color: #eeebe5;
+    color: var(--primary-color);
+}
+
+.pagination .page-item.active .page-link:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.pagination .page-link:focus {
+    box-shadow: none;
+}
+
+.form-check-input {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-check-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+.dashboard-main {
+    min-width: 0;
+    flex: 1;
+}
+
+@media (max-width: 767.98px) {
+
+    .dashboard-main .container-fluid {
+        padding: 16px !important;
+    }
+
+    .stats-card .card-body {
+        padding: 16px;
+    }
+
+    .task-tabs {
+        flex-wrap: wrap;
+        gap: 6px !important;
+    }
+
+    .task-tabs .nav-link {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .task-table {
+        min-width: 620px;
+        font-size: 13px;
+    }
+
+    .kanban-column {
+        min-height: 250px;
+        padding: 12px;
+    }
+
+    .kanban-card .card-body {
+        padding: 14px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+    }
+
+    .auth-page {
+        padding: 16px;
+    }
+
+    .login-card,
+    .register-card {
+        width: 100%;
+    }
+
+    .modal-title {
+        font-size: 18px;
+    }
+
+    .modal-body {
+        padding: 16px;
+    }
+}

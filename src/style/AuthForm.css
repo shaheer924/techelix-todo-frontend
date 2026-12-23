@@ -1,0 +1,122 @@
+.auth-page {
+    background: linear-gradient(135deg, #f7f5f0, #e9e4da);
+    padding: 24px;
+}
+
+.card.login-card,
+.card.register-card {
+    max-width: 420px;
+    background-color: #ffffff;
+    border: 1px solid #e8e1d7;
+    border-top: 4px solid var(--primary-color);
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.07);
+    padding: 28px;
+}
+
+.auth-page .form-control {
+    background-color: #fcfcfc;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border-color: #e1e1e1;
+}
+
+.auth-page .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(213, 139, 43, 0.12);
+}
+
+.auth-page .auth-link {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.auth-page .btn-primary {
+    padding: 12px;
+}
+
+.login-card {
+    background-color: var(--surface-color);
+    max-width: 420px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.login-btn {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: #bd7722;
+    --bs-btn-hover-border-color: #bd7722;
+    --bs-btn-active-bg: #bd7722;
+    --bs-btn-active-border-color: #bd7722;
+}
+.login-form .form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.login-form .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+.login-btn {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.login-btn:hover,
+.login-btn:active {
+    background-color: #bd7722 !important;
+}
+
+.card.login-card {
+    max-width: 420px;
+    background-color: var(--surface-color);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.btn.login-btn {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+
+    --bs-btn-hover-bg: #bd7722;
+    --bs-btn-hover-border-color: #bd7722;
+
+    --bs-btn-active-bg: #bd7722;
+    --bs-btn-active-border-color: #bd7722;
+
+    --bs-btn-disabled-bg: var(--primary-color);
+    --bs-btn-disabled-border-color: var(--primary-color);
+    --bs-btn-disabled-color: #ffffff;
+    --bs-btn-disabled-opacity: 0.65;
+    --bs-btn-focus-shadow-rgb: 213, 139, 43;
+}
+
+.login-logo {
+    mix-blend-mode: multiply;
+}
+
+.register-link {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.auth-page .login-card,
+.auth-page .register-card {
+    background-color: #ffffff;
+    border: 1px solid #e8e1d7;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.auth-page .form-control {
+    background-color: #fafafa;
+}

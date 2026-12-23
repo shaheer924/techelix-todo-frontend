@@ -1,0 +1,313 @@
+.task-tabs .nav-link {
+    color: var(--grey-color);
+    border-radius: 8px;
+}
+
+.task-tabs .nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn.task-btn {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: #bd7722;
+    --bs-btn-hover-border-color: #bd7722;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.modal-content {
+    border-radius: 16px;
+    border: none;
+}
+
+.modal-header,
+.modal-body,
+.modal-footer {
+    padding: 20px;
+}
+
+.modal-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.modal .form-control:focus,
+.modal .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+.btn.task-btn {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+
+    --bs-btn-hover-bg: #bd7722;
+    --bs-btn-hover-border-color: #bd7722;
+
+    --bs-btn-active-bg: #bd7722;
+    --bs-btn-active-border-color: #bd7722;
+
+    --bs-btn-disabled-bg: var(--primary-color);
+    --bs-btn-disabled-border-color: var(--primary-color);
+    --bs-btn-disabled-color: #ffffff;
+    --bs-btn-disabled-opacity: 0.6;
+}
+
+.modal-content {
+    border-radius: 16px;
+    border: none;
+}
+
+.modal .form-control,
+.modal .form-select {
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.modal-footer .btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.pagination {
+    --bs-pagination-color: var(--grey-color);
+    --bs-pagination-active-bg: var(--primary-color);
+    --bs-pagination-active-border-color: var(--primary-color);
+    --bs-pagination-hover-color: var(--primary-color);
+    --bs-pagination-hover-bg: var(--surface-color);
+    --bs-pagination-focus-box-shadow: none;
+}
+.task-deleting {
+    animation: deleteTask 0.3s ease forwards;
+    pointer-events: none;
+}
+
+@keyframes deleteTask {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+}
+
+.nav-pills.task-tabs {
+    --bs-nav-pills-link-active-bg: var(--primary-color);
+}
+
+.pagination {
+    --bs-pagination-color: var(--grey-color);
+    --bs-pagination-active-bg: var(--primary-color);
+    --bs-pagination-active-border-color: var(--primary-color);
+}
+
+.task-tabs .nav-link {
+    color: var(--grey-color);
+    padding: 10px 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.task-tabs .nav-link:hover {
+    color: var(--primary-color);
+    background-color: #f5f0e7;
+}
+
+.task-tabs .nav-link.active {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.pagination {
+    --bs-pagination-color: var(--grey-color);
+    --bs-pagination-active-bg: var(--primary-color);
+    --bs-pagination-active-border-color: var(--primary-color);
+    --bs-pagination-hover-color: var(--primary-color);
+}
+
+.kanban-column {
+    width: 100%;
+    min-height: 400px;
+    padding: 16px;
+    border-radius: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.kanban-column.pending {
+    --column-color: #d58b2b;
+    background-color: #f7f3eb;
+}
+
+.kanban-column.completed {
+    --column-color: #26966b;
+    background-color: #edf4f0;
+}
+
+.kanban-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--column-color);
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--column-color);
+}
+
+.task-count {
+    background-color: #ffffff;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.kanban-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.kanban-card.dragging {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary-color);
+}
+
+.drag-handle {
+    border: none;
+    background: transparent;
+    color: #999;
+    cursor: grab;
+    touch-action: none;
+}
+
+.drag-handle:active {
+    cursor: grabbing;
+}
+
+.category-badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.category-badge.personal {
+    background-color: #fff2dd;
+    color: #a66b1e;
+}
+
+.category-badge.professional {
+    background-color: #e5f3f7;
+    color: #347f91;
+}
+
+.drop-placeholder {
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+}
+
+.kanban-column.drag-over {
+    outline: 2px dashed var(--column-color);
+    outline-offset: -2px;
+}
+
+.task-page-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-heading {
+    white-space: nowrap;
+}
+
+.task-add-button {
+    justify-self: end;
+    white-space: nowrap;
+}
+
+.task-view-toggle .btn {
+    white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+    .task-page-header {
+        grid-template-columns: 1fr auto;
+    }
+
+    .task-heading {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 20px;
+    }
+
+    .task-add-button {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 14px;
+    }
+
+    .task-view-toggle {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+    }
+
+    .task-view-toggle .btn {
+        flex: 1;
+        font-size: 14px;
+    }
+}
+
+.clear-completed-icon {
+    width: 64px;
+    height: 64px;
+    background-color: #fde9e9;
+    color: #dc3545;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-search {
+    max-width: 350px;
+}
+
+.task-search .input-group-text {
+    background-color: #ffffff;
+    color: var(--grey-color);
+    border-right: none;
+}
+
+.task-search .form-control {
+    border-left: none;
+    box-shadow: none;
+}
+
+@media (max-width: 767.98px) {
+    .task-search {
+        max-width: 100%;
+    }
+}
